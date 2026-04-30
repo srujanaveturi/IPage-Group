@@ -1,0 +1,149 @@
+.vision-page {
+  width: 100%;
+  background: var(--bg-dark);
+  padding: 60px 5%;
+}
+
+.vision-hero {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.vision-hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.vision-lead {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.vision-container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.vision-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.vision-card {
+  padding: 30px;
+  height: 100%;
+}
+
+.vision-card h3 {
+  font-size: 1.5rem;
+  color: var(--accent-yellow);
+  margin-bottom: 16px;
+}
+
+.vision-card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.vision-list {
+  list-style: none;
+  padding: 0;
+}
+
+.vision-list li {
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  padding-left: 24px;
+  position: relative;
+}
+
+.vision-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--accent-yellow);
+}
+
+.vision-roadmap {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.vision-roadmap h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  position: relative;
+}
+
+.roadmap-grid::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--border-light);
+  z-index: 1;
+}
+
+.roadmap-item {
+  position: relative;
+  z-index: 2;
+}
+
+.roadmap-point {
+  width: 30px;
+  height: 30px;
+  background: var(--bg-dark);
+  border: 2px solid var(--accent-yellow);
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px var(--border-glow);
+}
+
+.roadmap-item h4 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.roadmap-item p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.section-margin {
+  margin-bottom: 60px;
+}
+
+@media (max-width: 768px) {
+  .vision-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .roadmap-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .roadmap-grid::before {
+    display: none;
+  }
+  
+  .vision-hero h1 {
+    font-size: 2.5rem;
+  }
+}

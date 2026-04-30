@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Core Colors - Updated Palette */
+  --bg-dark: #0e1012;
+  --bg-surface: #1a1c1e;
+  --bg-surface-hover: #262317;
+  
+  /* Accents */
+  --accent-yellow: #fec310;
+  --accent-gold: #d4a311;
+  --accent-muted-gold: #aa8411;
+  --accent-dark-gold: #7a5d0f;
+  --accent-dark: #0e1012;
+  
+  /* Required for compatibility with existing variable names */
+  --accent-cyan: #fec310;
+  --accent-blue: #262317;
+  --accent-navy: #0e1012;
+  
+  /* Text */
+  --text-primary: #e5e5eb;
+  --text-secondary: #b0b0b8;
+  --text-muted: #71717a;
+  
+  /* Borders */
+  --border-light: rgba(254, 195, 16, 0.15);
+  --border-glow: rgba(254, 195, 16, 0.4);
+  
+  /* Layout */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: var(--bg-surface);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #ffffff 0%, var(--accent-yellow) 50%, var(--accent-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 15px rgba(254, 195, 16, 0.3));
+}
+
+.subtle-glow {
+  box-shadow: 0 0 20px rgba(254, 195, 16, 0.15);
+}
+
+/* Global Components */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.05);
+  z-index: 2000;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  background: linear-gradient(to right, var(--accent-yellow), var(--accent-gold));
+  width: 0%;
+}
+
+.cta-button {
+  background: linear-gradient(135deg, var(--accent-yellow), var(--accent-gold));
+  color: #000000;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 20px rgba(254, 195, 16, 0.3);
+}
+
+.cta-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 40px rgba(254, 195, 16, 0.5);
+  filter: brightness(1.1);
+}
